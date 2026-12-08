@@ -1,0 +1,20 @@
+{
+  "name": "Kaskadör",
+  "short_name": "Kaskadör",
+  "description": "Endless motorcycle stunt game: pull mid-air stunts, fly through rings of fire and break bones!",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#160a0b",
+  "theme_color": "#160a0b",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
